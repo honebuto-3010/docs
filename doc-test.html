@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>資料閲覧 | honebuto-3010</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="doc-style.css">
+</head>
+<body>
+
+<!-- ▼ data-secret に generator.html で作った暗号コードを貼り付ける -->
+<div class="container" data-secret="thSjDa91KkIxxkrP3KZ+zI8ZWvyvC2xAsVsxCwdp0flNw9mMGwu4OGm2MgwTnXin3OfsUSUr7ENzEBHzXfmmM4Yv">
+
+    <div class="header-card">
+        <span class="sub-tag">CONFIDENTIAL DOCUMENT</span>
+        <h1>日本巡礼 ～四国八十八ヶ所～</h1>
+        <p>～閲覧専用ドキュメント～</p>
+    </div>
+
+    <div id="lock-area" class="lock-box">
+        <p class="lock-guide">閲覧用パスワードを入力してください</p>
+        <input type="password" id="pass-input" class="pass-input" placeholder="PASSWORD" autocomplete="off">
+        <button id="unlock-btn" class="btn-unlock">ロックを解除して閲覧する</button>
+        <p id="error-msg" class="error-msg"></p>
+    </div>
+
+    <div id="doc-viewer" class="doc-viewer">
+        <iframe id="pdf-frame" class="pdf-frame" title="PDF資料"></iframe>
+        <a id="pdf-link" href="#" target="_blank" class="btn-open-full">PDFを全画面で開く / 保存する</a>
+        <p class="mobile-note">※ボタンを押すと全画面で綺麗に閲覧・保存できます</p>
+    </div>
+
+    <div class="footer-card">
+        2026 honebuto-3010
+    </div>
+
+</div>
+
+<script src="doc-auth.js"></script>
+</body>
+</html>
